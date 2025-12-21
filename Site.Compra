@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>SEU NOME BEATS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SEU NOME BEATS</h1>
+  <p>TRAP • DRILL • DARK</p>
+</header>
+
+<section class="beat">
+  <h2>Beat: Night City</h2>
+  <audio controls>
+    <source src="beats/night-city.mp3" type="audio/mp3">
+  </audio>
+  <p>R$ 49,90</p>
+  <a href="#comprar" class="btn">Comprar</a>
+</section>
+
+</body>
+</html>
